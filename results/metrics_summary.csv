@@ -1,0 +1,10 @@
+dataset,dataset_display,model,model_display,approach_key,approach_label,accuracy,precision_macro,recall_macro,f1_macro,precision_weighted,recall_weighted,f1_weighted,feature_extraction_time_sec,ml_fit_time_sec,training_time_sec,epochs_ran,best_epoch
+chest_xray,Chest X-Ray Images (Pneumonia),resnet50,ResNet50,svm,Approach-1 (SVM),0.801282,0.846154,0.74359,0.759535,0.826923,0.801282,0.784583,30.0011,2.4815,32.4826,,
+chest_xray,Chest X-Ray Images (Pneumonia),resnet50,ResNet50,lr,Approach-1 (LR),0.817308,0.854421,0.765812,0.783037,0.837393,0.817308,0.804594,30.0011,0.1445,30.1456,,
+chest_xray,Chest X-Ray Images (Pneumonia),resnet50,ResNet50,end_to_end,Approach-2 (End-to-End),0.884615,0.915414,0.848718,0.867895,0.898731,0.884615,0.879644,0.0,0.0,424.21,15.0,13.0
+chest_xray,Chest X-Ray Images (Pneumonia),densenet121,DenseNet121,svm,Approach-1 (SVM),0.798077,0.873859,0.731624,0.74717,0.844597,0.798077,0.775533,31.3085,0.8089,32.1174,,
+chest_xray,Chest X-Ray Images (Pneumonia),densenet121,DenseNet121,lr,Approach-1 (LR),0.820513,0.884968,0.761538,0.780654,0.858226,0.820513,0.80403,31.3085,0.096,31.4045,,
+chest_xray,Chest X-Ray Images (Pneumonia),densenet121,DenseNet121,end_to_end,Approach-2 (End-to-End),0.873397,0.904238,0.83547,0.854477,0.887874,0.873397,0.867595,0.0,0.0,397.5215,14.0,9.0
+brain_mri,Brain MRI Images (Tumor Detection),resnet50,ResNet50,svm,Approach-1 (SVM),0.89875,0.904083,0.89875,0.89648,0.904083,0.89875,0.89648,14.5986,4.6822,19.2808,,
+brain_mri,Brain MRI Images (Tumor Detection),resnet50,ResNet50,lr,Approach-1 (LR),0.904375,0.909558,0.904375,0.901715,0.909558,0.904375,0.901715,14.5986,0.1926,14.7912,,
+brain_mri,Brain MRI Images (Tumor Detection),resnet50,ResNet50,end_to_end,Approach-2 (End-to-End),0.9525,0.9559,0.9525,0.951449,0.9559,0.9525,0.951449,0.0,0.0,163.5763,15.0,13.0

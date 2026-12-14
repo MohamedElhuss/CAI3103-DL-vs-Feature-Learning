@@ -1,0 +1,953 @@
+[
+  {
+    "dataset": "chest_xray",
+    "dataset_display": "Chest X-Ray Images (Pneumonia)",
+    "model": "resnet50",
+    "model_display": "ResNet50",
+    "approach_key": "svm",
+    "approach_label": "Approach-1 (SVM)",
+    "accuracy": 0.801282,
+    "precision_macro": 0.846154,
+    "recall_macro": 0.74359,
+    "f1_macro": 0.759535,
+    "precision_weighted": 0.826923,
+    "recall_weighted": 0.801282,
+    "f1_weighted": 0.784583,
+    "feature_extraction_time_sec": 30.0011,
+    "ml_fit_time_sec": 2.4815,
+    "training_time_sec": 32.4826,
+    "epochs_ran": null,
+    "best_epoch": null,
+    "class_names": [
+      "NORMAL",
+      "PNEUMONIA"
+    ],
+    "confusion_matrix": [
+      [
+        120,
+        114
+      ],
+      [
+        10,
+        380
+      ]
+    ],
+    "per_class_report": {
+      "NORMAL": {
+        "precision": 0.9230769230769231,
+        "recall": 0.5128205128205128,
+        "f1-score": 0.6593406593406593,
+        "support": 234.0
+      },
+      "PNEUMONIA": {
+        "precision": 0.7692307692307693,
+        "recall": 0.9743589743589743,
+        "f1-score": 0.8597285067873304,
+        "support": 390.0
+      },
+      "accuracy": 0.8012820512820513,
+      "macro avg": {
+        "precision": 0.8461538461538463,
+        "recall": 0.7435897435897436,
+        "f1-score": 0.7595345830639948,
+        "support": 624.0
+      },
+      "weighted avg": {
+        "precision": 0.8269230769230769,
+        "recall": 0.8012820512820513,
+        "f1-score": 0.7845830639948287,
+        "support": 624.0
+      }
+    },
+    "history": null
+  },
+  {
+    "dataset": "chest_xray",
+    "dataset_display": "Chest X-Ray Images (Pneumonia)",
+    "model": "resnet50",
+    "model_display": "ResNet50",
+    "approach_key": "lr",
+    "approach_label": "Approach-1 (LR)",
+    "accuracy": 0.817308,
+    "precision_macro": 0.854421,
+    "recall_macro": 0.765812,
+    "f1_macro": 0.783037,
+    "precision_weighted": 0.837393,
+    "recall_weighted": 0.817308,
+    "f1_weighted": 0.804594,
+    "feature_extraction_time_sec": 30.0011,
+    "ml_fit_time_sec": 0.1445,
+    "training_time_sec": 30.1456,
+    "epochs_ran": null,
+    "best_epoch": null,
+    "class_names": [
+      "NORMAL",
+      "PNEUMONIA"
+    ],
+    "confusion_matrix": [
+      [
+        131,
+        103
+      ],
+      [
+        11,
+        379
+      ]
+    ],
+    "per_class_report": {
+      "NORMAL": {
+        "precision": 0.9225352112676056,
+        "recall": 0.5598290598290598,
+        "f1-score": 0.6968085106382979,
+        "support": 234.0
+      },
+      "PNEUMONIA": {
+        "precision": 0.7863070539419087,
+        "recall": 0.9717948717948718,
+        "f1-score": 0.8692660550458715,
+        "support": 390.0
+      },
+      "accuracy": 0.8173076923076923,
+      "macro avg": {
+        "precision": 0.8544211326047572,
+        "recall": 0.7658119658119658,
+        "f1-score": 0.7830372828420846,
+        "support": 624.0
+      },
+      "weighted avg": {
+        "precision": 0.837392612939045,
+        "recall": 0.8173076923076923,
+        "f1-score": 0.8045944758930315,
+        "support": 624.0
+      }
+    },
+    "history": null
+  },
+  {
+    "dataset": "chest_xray",
+    "dataset_display": "Chest X-Ray Images (Pneumonia)",
+    "model": "resnet50",
+    "model_display": "ResNet50",
+    "approach_key": "end_to_end",
+    "approach_label": "Approach-2 (End-to-End)",
+    "accuracy": 0.884615,
+    "precision_macro": 0.915414,
+    "recall_macro": 0.848718,
+    "f1_macro": 0.867895,
+    "precision_weighted": 0.898731,
+    "recall_weighted": 0.884615,
+    "f1_weighted": 0.879644,
+    "feature_extraction_time_sec": 0.0,
+    "ml_fit_time_sec": 0.0,
+    "training_time_sec": 424.21,
+    "epochs_ran": 15,
+    "best_epoch": 13,
+    "class_names": [
+      "NORMAL",
+      "PNEUMONIA"
+    ],
+    "confusion_matrix": [
+      [
+        165,
+        69
+      ],
+      [
+        3,
+        387
+      ]
+    ],
+    "per_class_report": {
+      "NORMAL": {
+        "precision": 0.9821428571428571,
+        "recall": 0.7051282051282052,
+        "f1-score": 0.8208955223880597,
+        "support": 234.0
+      },
+      "PNEUMONIA": {
+        "precision": 0.8486842105263158,
+        "recall": 0.9923076923076923,
+        "f1-score": 0.9148936170212766,
+        "support": 390.0
+      },
+      "accuracy": 0.8846153846153846,
+      "macro avg": {
+        "precision": 0.9154135338345865,
+        "recall": 0.8487179487179488,
+        "f1-score": 0.8678945697046682,
+        "support": 624.0
+      },
+      "weighted avg": {
+        "precision": 0.8987312030075189,
+        "recall": 0.8846153846153846,
+        "f1-score": 0.8796443315338204,
+        "support": 624.0
+      }
+    },
+    "history": {
+      "epoch": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "train_loss": [
+        0.2331371299931368,
+        0.09697496726432439,
+        0.0702316690445516,
+        0.05478894706268037,
+        0.054955290622003335,
+        0.04637360866520923,
+        0.047747870742509156,
+        0.04024347205426023,
+        0.03990624575422834,
+        0.025173692795834108,
+        0.017239270683905395,
+        0.02467644209801047,
+        0.023087752717930995,
+        0.01612494384437096,
+        0.013167505881558824
+      ],
+      "train_acc": [
+        0.9142174432497013,
+        0.9663082437275986,
+        0.974910394265233,
+        0.9792114695340501,
+        0.9780167264038232,
+        0.980884109916368,
+        0.980884109916368,
+        0.985663082437276,
+        0.9847072879330944,
+        0.9925925925925926,
+        0.9942652329749104,
+        0.989247311827957,
+        0.991636798088411,
+        0.9949820788530466,
+        0.9961768219832736
+      ],
+      "val_loss": [
+        0.0807239438665972,
+        0.10331047397131793,
+        0.06461049406855957,
+        0.09583354637795329,
+        0.14128772896441427,
+        0.06287204856835768,
+        0.0635658442327413,
+        0.11569849687780555,
+        0.0680183007285344,
+        0.05099928291644496,
+        0.07051888225469365,
+        0.038180009494629026,
+        0.03513532665244272,
+        0.03727573505848784,
+        0.05006768558300405
+      ],
+      "val_acc": [
+        0.9780324737344794,
+        0.9770773638968482,
+        0.9847182425978988,
+        0.9484240687679083,
+        0.9264565425023877,
+        0.9684813753581661,
+        0.9675262655205349,
+        0.9484240687679083,
+        0.9665711556829035,
+        0.9808978032473734,
+        0.9713467048710601,
+        0.9866284622731614,
+        0.9866284622731614,
+        0.9837631327602674,
+        0.9789875835721108
+      ],
+      "lr": [
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        5e-05,
+        5e-05,
+        5e-05,
+        5e-05,
+        5e-05,
+        5e-05
+      ]
+    }
+  },
+  {
+    "dataset": "chest_xray",
+    "dataset_display": "Chest X-Ray Images (Pneumonia)",
+    "model": "densenet121",
+    "model_display": "DenseNet121",
+    "approach_key": "svm",
+    "approach_label": "Approach-1 (SVM)",
+    "accuracy": 0.798077,
+    "precision_macro": 0.873859,
+    "recall_macro": 0.731624,
+    "f1_macro": 0.74717,
+    "precision_weighted": 0.844597,
+    "recall_weighted": 0.798077,
+    "f1_weighted": 0.775533,
+    "feature_extraction_time_sec": 31.3085,
+    "ml_fit_time_sec": 0.8089,
+    "training_time_sec": 32.1174,
+    "epochs_ran": null,
+    "best_epoch": null,
+    "class_names": [
+      "NORMAL",
+      "PNEUMONIA"
+    ],
+    "confusion_matrix": [
+      [
+        109,
+        125
+      ],
+      [
+        1,
+        389
+      ]
+    ],
+    "per_class_report": {
+      "NORMAL": {
+        "precision": 0.990909090909091,
+        "recall": 0.4658119658119658,
+        "f1-score": 0.6337209302325582,
+        "support": 234.0
+      },
+      "PNEUMONIA": {
+        "precision": 0.7568093385214008,
+        "recall": 0.9974358974358974,
+        "f1-score": 0.8606194690265486,
+        "support": 390.0
+      },
+      "accuracy": 0.7980769230769231,
+      "macro avg": {
+        "precision": 0.8738592147152459,
+        "recall": 0.7316239316239317,
+        "f1-score": 0.7471701996295534,
+        "support": 624.0
+      },
+      "weighted avg": {
+        "precision": 0.8445967456667847,
+        "recall": 0.7980769230769231,
+        "f1-score": 0.7755325169788022,
+        "support": 624.0
+      }
+    },
+    "history": null
+  },
+  {
+    "dataset": "chest_xray",
+    "dataset_display": "Chest X-Ray Images (Pneumonia)",
+    "model": "densenet121",
+    "model_display": "DenseNet121",
+    "approach_key": "lr",
+    "approach_label": "Approach-1 (LR)",
+    "accuracy": 0.820513,
+    "precision_macro": 0.884968,
+    "recall_macro": 0.761538,
+    "f1_macro": 0.780654,
+    "precision_weighted": 0.858226,
+    "recall_weighted": 0.820513,
+    "f1_weighted": 0.80403,
+    "feature_extraction_time_sec": 31.3085,
+    "ml_fit_time_sec": 0.096,
+    "training_time_sec": 31.4045,
+    "epochs_ran": null,
+    "best_epoch": null,
+    "class_names": [
+      "NORMAL",
+      "PNEUMONIA"
+    ],
+    "confusion_matrix": [
+      [
+        123,
+        111
+      ],
+      [
+        1,
+        389
+      ]
+    ],
+    "per_class_report": {
+      "NORMAL": {
+        "precision": 0.9919354838709677,
+        "recall": 0.5256410256410257,
+        "f1-score": 0.6871508379888268,
+        "support": 234.0
+      },
+      "PNEUMONIA": {
+        "precision": 0.778,
+        "recall": 0.9974358974358974,
+        "f1-score": 0.8741573033707866,
+        "support": 390.0
+      },
+      "accuracy": 0.8205128205128205,
+      "macro avg": {
+        "precision": 0.8849677419354839,
+        "recall": 0.7615384615384615,
+        "f1-score": 0.7806540706798066,
+        "support": 624.0
+      },
+      "weighted avg": {
+        "precision": 0.8582258064516128,
+        "recall": 0.8205128205128205,
+        "f1-score": 0.8040298788525516,
+        "support": 624.0
+      }
+    },
+    "history": null
+  },
+  {
+    "dataset": "chest_xray",
+    "dataset_display": "Chest X-Ray Images (Pneumonia)",
+    "model": "densenet121",
+    "model_display": "DenseNet121",
+    "approach_key": "end_to_end",
+    "approach_label": "Approach-2 (End-to-End)",
+    "accuracy": 0.873397,
+    "precision_macro": 0.904238,
+    "recall_macro": 0.83547,
+    "f1_macro": 0.854477,
+    "precision_weighted": 0.887874,
+    "recall_weighted": 0.873397,
+    "f1_weighted": 0.867595,
+    "feature_extraction_time_sec": 0.0,
+    "ml_fit_time_sec": 0.0,
+    "training_time_sec": 397.5215,
+    "epochs_ran": 14,
+    "best_epoch": 9,
+    "class_names": [
+      "NORMAL",
+      "PNEUMONIA"
+    ],
+    "confusion_matrix": [
+      [
+        160,
+        74
+      ],
+      [
+        5,
+        385
+      ]
+    ],
+    "per_class_report": {
+      "NORMAL": {
+        "precision": 0.9696969696969697,
+        "recall": 0.6837606837606838,
+        "f1-score": 0.8020050125313283,
+        "support": 234.0
+      },
+      "PNEUMONIA": {
+        "precision": 0.8387799564270153,
+        "recall": 0.9871794871794872,
+        "f1-score": 0.9069493521790342,
+        "support": 390.0
+      },
+      "accuracy": 0.8733974358974359,
+      "macro avg": {
+        "precision": 0.9042384630619925,
+        "recall": 0.8354700854700855,
+        "f1-score": 0.8544771823551812,
+        "support": 624.0
+      },
+      "weighted avg": {
+        "precision": 0.8878738364032481,
+        "recall": 0.8733974358974359,
+        "f1-score": 0.8675952248111444,
+        "support": 624.0
+      }
+    },
+    "history": {
+      "epoch": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "train_loss": [
+        0.17134079296529078,
+        0.07643317723938285,
+        0.07049006442122134,
+        0.047115774525678854,
+        0.0546327406266791,
+        0.03866458913642944,
+        0.041994589202388626,
+        0.025077930045035404,
+        0.01913428828743339,
+        0.02419075912160614,
+        0.012726468236264612,
+        0.017346138041355205,
+        0.012384615455316814,
+        0.010163773252409544
+      ],
+      "train_acc": [
+        0.9275985663082438,
+        0.9734767025089606,
+        0.9739545997610514,
+        0.982078853046595,
+        0.9816009557945041,
+        0.9854241338112306,
+        0.984468339307049,
+        0.9925925925925926,
+        0.9947431302270012,
+        0.9909199522102748,
+        0.9959378733572282,
+        0.9942652329749104,
+        0.9959378733572282,
+        0.9968936678614098
+      ],
+      "val_loss": [
+        0.08690170001562368,
+        0.057718753826483345,
+        0.05472644502270358,
+        0.045507279221580474,
+        0.1630807017948418,
+        0.0656081259610005,
+        0.11035989623947323,
+        0.04774207671825821,
+        0.034788475045750854,
+        0.04793312817973413,
+        0.05927451118637733,
+        0.054197936334464666,
+        0.03721677212580752,
+        0.0513118023601309
+      ],
+      "val_acc": [
+        0.9531996179560649,
+        0.9866284622731614,
+        0.9732569245463228,
+        0.9866284622731614,
+        0.9283667621776505,
+        0.9856733524355301,
+        0.9398280802292264,
+        0.9780324737344794,
+        0.9837631327602674,
+        0.9770773638968482,
+        0.9742120343839542,
+        0.9732569245463228,
+        0.9808978032473734,
+        0.9703915950334289
+      ],
+      "lr": [
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        5e-05,
+        5e-05,
+        5e-05,
+        5e-05,
+        5e-05,
+        2.5e-05,
+        2.5e-05
+      ]
+    }
+  },
+  {
+    "dataset": "brain_mri",
+    "dataset_display": "Brain MRI Images (Tumor Detection)",
+    "model": "resnet50",
+    "model_display": "ResNet50",
+    "approach_key": "svm",
+    "approach_label": "Approach-1 (SVM)",
+    "accuracy": 0.89875,
+    "precision_macro": 0.904083,
+    "recall_macro": 0.89875,
+    "f1_macro": 0.89648,
+    "precision_weighted": 0.904083,
+    "recall_weighted": 0.89875,
+    "f1_weighted": 0.89648,
+    "feature_extraction_time_sec": 14.5986,
+    "ml_fit_time_sec": 4.6822,
+    "training_time_sec": 19.2808,
+    "epochs_ran": null,
+    "best_epoch": null,
+    "class_names": [
+      "Glioma",
+      "Meningioma",
+      "No Tumor",
+      "Pituitary"
+    ],
+    "confusion_matrix": [
+      [
+        288,
+        81,
+        26,
+        5
+      ],
+      [
+        18,
+        363,
+        10,
+        9
+      ],
+      [
+        0,
+        0,
+        400,
+        0
+      ],
+      [
+        1,
+        11,
+        1,
+        387
+      ]
+    ],
+    "per_class_report": {
+      "Glioma": {
+        "precision": 0.9381107491856677,
+        "recall": 0.72,
+        "f1-score": 0.8147100424328148,
+        "support": 400.0
+      },
+      "Meningioma": {
+        "precision": 0.7978021978021979,
+        "recall": 0.9075,
+        "f1-score": 0.8491228070175438,
+        "support": 400.0
+      },
+      "No Tumor": {
+        "precision": 0.9153318077803204,
+        "recall": 1.0,
+        "f1-score": 0.955794504181601,
+        "support": 400.0
+      },
+      "Pituitary": {
+        "precision": 0.9650872817955112,
+        "recall": 0.9675,
+        "f1-score": 0.9662921348314607,
+        "support": 400.0
+      },
+      "accuracy": 0.89875,
+      "macro avg": {
+        "precision": 0.9040830091409242,
+        "recall": 0.8987499999999999,
+        "f1-score": 0.8964798721158551,
+        "support": 1600.0
+      },
+      "weighted avg": {
+        "precision": 0.9040830091409242,
+        "recall": 0.89875,
+        "f1-score": 0.8964798721158551,
+        "support": 1600.0
+      }
+    },
+    "history": null
+  },
+  {
+    "dataset": "brain_mri",
+    "dataset_display": "Brain MRI Images (Tumor Detection)",
+    "model": "resnet50",
+    "model_display": "ResNet50",
+    "approach_key": "lr",
+    "approach_label": "Approach-1 (LR)",
+    "accuracy": 0.904375,
+    "precision_macro": 0.909558,
+    "recall_macro": 0.904375,
+    "f1_macro": 0.901715,
+    "precision_weighted": 0.909558,
+    "recall_weighted": 0.904375,
+    "f1_weighted": 0.901715,
+    "feature_extraction_time_sec": 14.5986,
+    "ml_fit_time_sec": 0.1926,
+    "training_time_sec": 14.7912,
+    "epochs_ran": null,
+    "best_epoch": null,
+    "class_names": [
+      "Glioma",
+      "Meningioma",
+      "No Tumor",
+      "Pituitary"
+    ],
+    "confusion_matrix": [
+      [
+        290,
+        69,
+        31,
+        10
+      ],
+      [
+        12,
+        368,
+        9,
+        11
+      ],
+      [
+        0,
+        0,
+        400,
+        0
+      ],
+      [
+        1,
+        10,
+        0,
+        389
+      ]
+    ],
+    "per_class_report": {
+      "Glioma": {
+        "precision": 0.9570957095709571,
+        "recall": 0.725,
+        "f1-score": 0.8250355618776671,
+        "support": 400.0
+      },
+      "Meningioma": {
+        "precision": 0.8232662192393736,
+        "recall": 0.92,
+        "f1-score": 0.8689492325855962,
+        "support": 400.0
+      },
+      "No Tumor": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 400.0
+      },
+      "Pituitary": {
+        "precision": 0.948780487804878,
+        "recall": 0.9725,
+        "f1-score": 0.9604938271604938,
+        "support": 400.0
+      },
+      "accuracy": 0.904375,
+      "macro avg": {
+        "precision": 0.9095583314265294,
+        "recall": 0.904375,
+        "f1-score": 0.9017148935011774,
+        "support": 1600.0
+      },
+      "weighted avg": {
+        "precision": 0.9095583314265295,
+        "recall": 0.904375,
+        "f1-score": 0.9017148935011774,
+        "support": 1600.0
+      }
+    },
+    "history": null
+  },
+  {
+    "dataset": "brain_mri",
+    "dataset_display": "Brain MRI Images (Tumor Detection)",
+    "model": "resnet50",
+    "model_display": "ResNet50",
+    "approach_key": "end_to_end",
+    "approach_label": "Approach-2 (End-to-End)",
+    "accuracy": 0.9525,
+    "precision_macro": 0.9559,
+    "recall_macro": 0.9525,
+    "f1_macro": 0.951449,
+    "precision_weighted": 0.9559,
+    "recall_weighted": 0.9525,
+    "f1_weighted": 0.951449,
+    "feature_extraction_time_sec": 0.0,
+    "ml_fit_time_sec": 0.0,
+    "training_time_sec": 163.5763,
+    "epochs_ran": 15,
+    "best_epoch": 13,
+    "class_names": [
+      "Glioma",
+      "Meningioma",
+      "No Tumor",
+      "Pituitary"
+    ],
+    "confusion_matrix": [
+      [
+        331,
+        30,
+        39,
+        0
+      ],
+      [
+        1,
+        393,
+        3,
+        3
+      ],
+      [
+        0,
+        0,
+        400,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        400
+      ]
+    ],
+    "per_class_report": {
+      "Glioma": {
+        "precision": 0.9969879518072289,
+        "recall": 0.8275,
+        "f1-score": 0.9043715846994536,
+        "support": 400.0
+      },
+      "Meningioma": {
+        "precision": 0.9290780141843972,
+        "recall": 0.9825,
+        "f1-score": 0.9550425273390036,
+        "support": 400.0
+      },
+      "No Tumor": {
+        "precision": 0.9049773755656109,
+        "recall": 1.0,
+        "f1-score": 0.9501187648456056,
+        "support": 400.0
+      },
+      "Pituitary": {
+        "precision": 0.9925558312655087,
+        "recall": 1.0,
+        "f1-score": 0.9962640099626401,
+        "support": 400.0
+      },
+      "accuracy": 0.9525,
+      "macro avg": {
+        "precision": 0.9558997932056864,
+        "recall": 0.9525,
+        "f1-score": 0.9514492217116758,
+        "support": 1600.0
+      },
+      "weighted avg": {
+        "precision": 0.9558997932056863,
+        "recall": 0.9525,
+        "f1-score": 0.9514492217116757,
+        "support": 1600.0
+      }
+    },
+    "history": {
+      "epoch": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "train_loss": [
+        0.4626345779214587,
+        0.13870124545480525,
+        0.09135121461669249,
+        0.06726296448947064,
+        0.051865959701327874,
+        0.056943262629543565,
+        0.03485992446575048,
+        0.027401929031891217,
+        0.028517921471835246,
+        0.019730503896218058,
+        0.02392035416726555,
+        0.020358218951774427,
+        0.011756668614439799,
+        0.005231569502211641,
+        0.00730337455949796
+      ],
+      "train_acc": [
+        0.8466517857142857,
+        0.9504464285714286,
+        0.9669642857142857,
+        0.9783482142857143,
+        0.9823660714285715,
+        0.9796875,
+        0.9870535714285714,
+        0.990625,
+        0.990625,
+        0.9928571428571429,
+        0.9919642857142857,
+        0.9935267857142858,
+        0.9962053571428572,
+        0.9984375,
+        0.9973214285714286
+      ],
+      "val_loss": [
+        0.2265531682542392,
+        0.10960061959922314,
+        0.08331653670008693,
+        0.057823342796681186,
+        0.053714409976133276,
+        0.06570682387266841,
+        0.05213932196742722,
+        0.03555070680033948,
+        0.04814920185848937,
+        0.045996968581208164,
+        0.048151855476732765,
+        0.045761530460939476,
+        0.025449627649088924,
+        0.028062270504804993,
+        0.029163181678658084
+      ],
+      "val_acc": [
+        0.9205357142857142,
+        0.9607142857142857,
+        0.9767857142857143,
+        0.98125,
+        0.9803571428571428,
+        0.9821428571428571,
+        0.9821428571428571,
+        0.9892857142857143,
+        0.9857142857142858,
+        0.9848214285714286,
+        0.9830357142857142,
+        0.9883928571428572,
+        0.9919642857142857,
+        0.9901785714285715,
+        0.9910714285714286
+      ],
+      "lr": [
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        0.0001,
+        5e-05,
+        5e-05,
+        5e-05,
+        5e-05
+      ]
+    }
+  }
+]

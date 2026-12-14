@@ -1,0 +1,20 @@
+# Datasets & caches
+data/
+*.zip
+*.tar.gz
+
+# Model checkpoints & Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.pt
+*.pth
+results/checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

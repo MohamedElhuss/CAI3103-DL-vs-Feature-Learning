@@ -1,0 +1,90 @@
+{
+  "chest_xray": {
+    "dataset_key": "chest_xray",
+    "display_name": "Chest X-Ray Images (Pneumonia)",
+    "source": "Kaggle (Paul Mooney) / Mendeley Data (Kermany et al.)",
+    "domain": "Medical Diagnosis",
+    "root_path": "C:\\Users\\mdaif\\.cache\\kagglehub\\datasets\\paultimothymooney\\chest-xray-pneumonia\\versions\\2\\chest_xray",
+    "target_resolution": "224 x 224",
+    "target_channels": 3,
+    "raw_color_modes": {
+      "L": 943,
+      "RGB": 57
+    },
+    "raw_resolution_summary": "Variable: W=[400..2566] (median 1301), H=[138..2601] (median 894) -> Resized to 224x224",
+    "num_classes": 2,
+    "class_names": [
+      "NORMAL",
+      "PNEUMONIA"
+    ],
+    "total_samples": 5856,
+    "class_counts_total": {
+      "NORMAL": 1583,
+      "PNEUMONIA": 4273
+    },
+    "split_strategy": "Official Test preserved; Train (+ tiny Val if present) stratified 80/20 into Train/Val",
+    "split_counts": {
+      "Train": {
+        "NORMAL": 1079,
+        "PNEUMONIA": 3106
+      },
+      "Validation": {
+        "NORMAL": 270,
+        "PNEUMONIA": 777
+      },
+      "Test": {
+        "NORMAL": 234,
+        "PNEUMONIA": 390
+      }
+    }
+  },
+  "brain_mri": {
+    "dataset_key": "brain_mri",
+    "display_name": "Brain MRI Images (Tumor Detection)",
+    "source": "Kaggle (Masoud Nickparvar Brain Tumor MRI Dataset)",
+    "domain": "Medical Imaging",
+    "root_path": "C:\\Users\\mdaif\\.cache\\kagglehub\\datasets\\masoudnickparvar\\brain-tumor-mri-dataset\\versions\\2",
+    "target_resolution": "224 x 224",
+    "target_channels": 3,
+    "raw_color_modes": {
+      "RGB": 595,
+      "L": 405
+    },
+    "raw_resolution_summary": "Variable: W=[150..1338] (median 512), H=[168..1304] (median 512) -> Resized to 224x224",
+    "num_classes": 4,
+    "class_names": [
+      "Glioma",
+      "Meningioma",
+      "No Tumor",
+      "Pituitary"
+    ],
+    "total_samples": 7200,
+    "class_counts_total": {
+      "Glioma": 1800,
+      "Meningioma": 1800,
+      "No Tumor": 1800,
+      "Pituitary": 1800
+    },
+    "split_strategy": "Official Test preserved; Train (+ tiny Val if present) stratified 80/20 into Train/Val",
+    "split_counts": {
+      "Train": {
+        "Glioma": 1120,
+        "Meningioma": 1120,
+        "No Tumor": 1120,
+        "Pituitary": 1120
+      },
+      "Validation": {
+        "Glioma": 280,
+        "Meningioma": 280,
+        "No Tumor": 280,
+        "Pituitary": 280
+      },
+      "Test": {
+        "Glioma": 400,
+        "Meningioma": 400,
+        "No Tumor": 400,
+        "Pituitary": 400
+      }
+    }
+  }
+}

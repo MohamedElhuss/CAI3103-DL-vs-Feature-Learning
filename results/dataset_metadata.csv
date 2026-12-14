@@ -1,0 +1,3 @@
+dataset_key,display_name,domain,source,resolution,channels,num_classes,classes,total_N,train_N,val_N,test_N,split_strategy
+chest_xray,Chest X-Ray Images (Pneumonia),Medical Diagnosis,Kaggle (Paul Mooney) / Mendeley Data (Kermany et al.),224 x 224,3,2,"NORMAL, PNEUMONIA",5856,4185,1047,624,Official Test preserved; Train (+ tiny Val if present) stratified 80/20 into Train/Val
+brain_mri,Brain MRI Images (Tumor Detection),Medical Imaging,Kaggle (Masoud Nickparvar Brain Tumor MRI Dataset),224 x 224,3,4,"Glioma, Meningioma, No Tumor, Pituitary",7200,4480,1120,1600,Official Test preserved; Train (+ tiny Val if present) stratified 80/20 into Train/Val
